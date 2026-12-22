@@ -1,0 +1,43 @@
+# Oppacrypt: a vault-guard dark theme for Omarchy 4.6
+# Sampled from backgrounds/01-oppacrypt.jpeg: hull shadow, teal mist, robot armor,
+# cyan vault seam, and the single amber status light.
+mode = "dark"
+
+accent = "#2fd6dc"
+selection = "#17464a"
+selection_foreground = "#eafcfb"
+muted = "#7a9ea1"
+
+# Active border: vault seam cyan into armor teal
+hyprland_active_border = "rgba(4ee6eaee) rgba(148f8cee) 45deg"
+hyprland_inactive_border = "rgba(24474ccc)"
+
+background = "#09181c"
+dark_background = "#061216"
+darker_background = "#040c0f"
+lighter_background = "#10262b"
+
+foreground = "#d3e8e7"
+dark_foreground = "#7a9ea1"
+light_foreground = "#a9c8c8"
+bright_foreground = "#effcfb"
+
+red = "#e5727a"
+yellow = "#f0b35a"
+orange = "#e8925a"
+green = "#4fc58f"
+cyan = "#2bc4c6"
+blue = "#5fa8dc"
+magenta = "#a796e0"
+brown = "#b08f6e"
+
+bright_red = "#f5929a"
+bright_yellow = "#ffcc80"
+bright_green = "#7be0b0"
+bright_cyan = "#6ff0f2"
+bright_blue = "#8cc6f0"
+bright_magenta = "#c6b8f2"
+
+icon_mark = "#2fd6dc"
+splash_accent = "#2fd6dc"
+splash_foreground = "#d3e8e7"

@@ -1,0 +1,25 @@
+# Oppacrypt: standalone Ghostty theme
+# https://github.com/hexawulf/omarchy-oppacrypt-theme
+background = #09181C
+foreground = #D3E8E7
+cursor-color = #4EE6EA
+cursor-text = #09181C
+selection-background = #17464A
+selection-foreground = #EAFCFB
+split-divider-color = #24474C
+palette = 0=#10262B
+palette = 1=#E5727A
+palette = 2=#4FC58F
+palette = 3=#F0B35A
+palette = 4=#5FA8DC
+palette = 5=#A796E0
+palette = 6=#2BC4C6
+palette = 7=#D3E8E7
+palette = 8=#7A9EA1
+palette = 9=#F5929A
+palette = 10=#7BE0B0
+palette = 11=#FFCC80
+palette = 12=#8CC6F0
+palette = 13=#C6B8F2
+palette = 14=#6FF0F2
+palette = 15=#EFFCFB

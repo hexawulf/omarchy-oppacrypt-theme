@@ -1,0 +1,96 @@
+# Oppacrypt: btop theme
+# Armor teal gradients that rise through amber to alarm red.
+
+# Main background
+theme[main_bg]="#09181c"
+
+# Main text color
+theme[main_fg]="#d3e8e7"
+
+# Title color for boxes
+theme[title]="#a9f3f2"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#6ff0f2"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#17464a"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#6ff0f2"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7a9ea1"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#a9f3f2"
+
+# Background color of the percentage meters
+theme[meter_bg]="#17464a"
+
+# Misc colors for processes box
+theme[proc_misc]="#2fd6dc"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#2bc4c6"
+theme[mem_box]="#148f8c"
+theme[net_box]="#2fd6dc"
+theme[proc_box]="#1d6c6e"
+
+# Box divider line and small boxes line color
+theme[div_line]="#17464a"
+
+# Temperature graph color (Deep Teal -> Status Amber -> Alarm Red)
+theme[temp_start]="#2bc4c6"
+theme[temp_mid]="#f0b35a"
+theme[temp_end]="#e5727a"
+
+# CPU graph colors (Active Teal -> Dark Highlight -> Glow)
+theme[cpu_start]="#148f8c"
+theme[cpu_mid]="#2bc4c6"
+theme[cpu_end]="#6ff0f2"
+
+# Mem/Disk free meter (Deep Teal -> Primary Teal -> Seam Cyan)
+theme[free_start]="#1d6c6e"
+theme[free_mid]="#2bc4c6"
+theme[free_end]="#6ff0f2"
+
+# Mem/Disk cached meter (Active Teal -> Hull Blue -> Cipher Violet)
+theme[cached_start]="#148f8c"
+theme[cached_mid]="#5fa8dc"
+theme[cached_end]="#a796e0"
+
+# Mem/Disk available meter (Dark Highlight -> Status Amber -> Heated Copper)
+theme[available_start]="#2fd6dc"
+theme[available_mid]="#f0b35a"
+theme[available_end]="#e8925a"
+
+# Mem/Disk used meter (Primary Teal -> Status Amber -> Alarm Red)
+theme[used_start]="#2bc4c6"
+theme[used_mid]="#f0b35a"
+theme[used_end]="#e5727a"
+
+# Download graph colors (Deep Teal -> Primary Teal -> Glow)
+theme[download_start]="#1d6c6e"
+theme[download_mid]="#2bc4c6"
+theme[download_end]="#6ff0f2"
+
+# Upload graph colors (Active Teal -> Hull Blue -> Cipher Violet)
+theme[upload_start]="#148f8c"
+theme[upload_mid]="#5fa8dc"
+theme[upload_end]="#a796e0"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#1d6c6e"
+theme[process_mid]="#2bc4c6"
+theme[process_end]="#6ff0f2"
+
+# Graph gradient colors (hull shadow to vault seam cyan)
+theme[gradient_color_0]="#09181c"
+theme[gradient_color_1]="#10262b"
+theme[gradient_color_2]="#17464a"
+theme[gradient_color_3]="#1d6c6e"
+theme[gradient_color_4]="#148f8c"
+theme[gradient_color_5]="#2bc4c6"
+theme[gradient_color_6]="#2fd6dc"
+theme[gradient_color_7]="#6ff0f2"

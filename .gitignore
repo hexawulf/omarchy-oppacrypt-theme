@@ -1,0 +1,11 @@
+# Local rendered intro videos (reproducible via extras/zoom-on-load/render-zoom-intro.sh)
+backgrounds/intros/
+*.mp4
+*.mkv
+*.mov
+
+# OS and editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~
