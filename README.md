@@ -4,6 +4,8 @@
 
 A dark teal vault-guard theme for [Omarchy](https://omarchy.org/) 4.6. It is the companion theme for the [Oppacrypt](https://github.com/hexawulf/oppacrypt) plugin.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/oppacrypt)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-2FD6DC?style=flat-square&labelColor=09181C)](https://omarchy.org/)
 [![Mode Dark](https://img.shields.io/badge/Mode-Dark-148F8C?style=flat-square&labelColor=09181C)](#color-palette)
 [![Plugin Oppacrypt](https://img.shields.io/badge/Plugin-Oppacrypt-2BC4C6?style=flat-square&labelColor=09181C)](https://github.com/hexawulf/oppacrypt)
