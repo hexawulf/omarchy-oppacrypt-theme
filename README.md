@@ -101,7 +101,7 @@ omarchy theme set oppacrypt
 
 You can also open the Omarchy menu, go to **Install > Style > Theme** and paste the repository address.
 
-The extras below need this full install from GitHub. An install from the Omarchy Marketplace contains only the core theme files.
+The Ghostty file below needs this full install from GitHub. An install from the Omarchy Marketplace contains only the core theme files, which include the intro.
 
 ### Ghostty theme
 
@@ -122,23 +122,27 @@ theme = oppacrypt
 
 ![Fastfetch with the pixel-art vault guard](previews/fastfetch.png)
 
-The installer adds the pixel-art guard and an Omarchy hook. Fastfetch then uses this layout while the theme is active and returns to your own layout with other themes. It keeps a copy of your current config as `default.jsonc`.
+The [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) repository has an installer. It adds this layout and an Omarchy hook. Fastfetch then uses the layout while the theme is active and returns to your own layout with other themes. It keeps a copy of your current config as `default.jsonc`.
 
 ```bash
-~/.config/omarchy/themes/oppacrypt/extras/fastfetch/install-hook.sh --dry-run
-~/.config/omarchy/themes/oppacrypt/extras/fastfetch/install-hook.sh
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./fastfetch-theme.sh install oppacrypt --dry-run
+./fastfetch-theme.sh install oppacrypt
 ```
 
-Run it with `--uninstall` to remove it. The layout needs a Nerd Font and a terminal with true color.
+Run `./fastfetch-theme.sh uninstall oppacrypt` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
 
 ### Zoom intro
 
 The theme includes the intro video. It starts close to the guard and pulls back to the full vault door in 5 seconds. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
 
-The video is 2560x1440. To make another size, install the theme from this repository and render it with `ffmpeg`. This example replaces the video with a 4K version:
+The video is 2560x1440. To make another size, use `render-intro.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). It needs `ffmpeg`. This example replaces the video with a 4K version:
 
 ```bash
-~/.config/omarchy/themes/oppacrypt/extras/zoom-on-load/install-hook.sh --mode native --res 3840x2160
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./render-intro.sh oppacrypt --res 3840x2160
 ```
 
 To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
@@ -152,8 +156,7 @@ To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 - `backgrounds/01-oppacrypt.jpeg`: the 2720x1530 wallpaper.
 - `backgrounds/intros/01-oppacrypt.mp4`: the 5-second zoom intro (2560x1440, 60 fps).
 - `extras/ghostty/oppacrypt`: the standalone Ghostty theme.
-- `extras/fastfetch/`: the pixel-art logo, the layout and the installer.
-- `extras/zoom-on-load/`: the intro renderer, player and installer.
+- `extras/fastfetch/`: the pixel-art logo and the layout.
 
 ## Credits and license
 
