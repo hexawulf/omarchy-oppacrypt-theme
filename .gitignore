@@ -1,6 +1,5 @@
-# Local rendered intro videos (reproducible via extras/zoom-on-load/render-zoom-intro.sh)
-backgrounds/intros/
-*.mp4
+# Draft videos. The finished intro in backgrounds/intros/ is tracked.
+extras/**/*.mp4
 *.mkv
 *.mov
 

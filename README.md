@@ -133,13 +133,15 @@ Run it with `--uninstall` to remove it. The layout needs a Nerd Font and a termi
 
 ### Zoom intro
 
-The intro starts close to the guard and pulls back to the full vault door in 3 seconds. The last frame matches the wallpaper. This repository contains no video file. The script renders it on your computer with `ffmpeg`.
+The theme includes the intro video. It starts close to the guard and pulls back to the full vault door in 5 seconds. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
+
+The video is 2560x1440. To make another size, install the theme from this repository and render it with `ffmpeg`. This example replaces the video with a 4K version:
 
 ```bash
-~/.config/omarchy/themes/oppacrypt/extras/zoom-on-load/install-hook.sh --mode native --res 2560x1440
+~/.config/omarchy/themes/oppacrypt/extras/zoom-on-load/install-hook.sh --mode native --res 3840x2160
 ```
 
-Omarchy then plays the intro at login and when you select the theme. Use `--res 3840x2160` for a 4K screen. Run the script with `--uninstall` to remove the intro, or with `--help` to see all options.
+To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 
 ## Files
 
@@ -148,6 +150,7 @@ Omarchy then plays the intro at login and when you select the theme. Use `--res 
 - `btop.theme`: btop colors that go from teal through amber to red.
 - `chromium.theme`: the browser frame color.
 - `backgrounds/01-oppacrypt.jpeg`: the 2720x1530 wallpaper.
+- `backgrounds/intros/01-oppacrypt.mp4`: the 5-second zoom intro (2560x1440, 60 fps).
 - `extras/ghostty/oppacrypt`: the standalone Ghostty theme.
 - `extras/fastfetch/`: the pixel-art logo, the layout and the installer.
 - `extras/zoom-on-load/`: the intro renderer, player and installer.

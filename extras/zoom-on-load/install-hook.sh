@@ -12,8 +12,8 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
 MODE="hook"
 RES="1920x1080"
 FPS="60"
-DURATION="3.0"
-ZOOM="1.08"
+DURATION="5.0"
+ZOOM="1.12"
 DIRECTION="settle"
 DRY_RUN=0
 UNINSTALL=0
@@ -34,8 +34,8 @@ Options:
                        so Omarchy's built-in OWE intro runner plays it automatically (default: hook)
   --res WxH            Resolution passed to render-zoom-intro.sh (default: 1920x1080)
   --fps N              FPS passed to render-zoom-intro.sh (default: 60)
-  --duration SEC       Duration passed to render-zoom-intro.sh (default: 3.0)
-  --zoom FACTOR        Zoom factor passed to render-zoom-intro.sh (default: 1.08)
+  --duration SEC       Duration passed to render-zoom-intro.sh (default: 5.0)
+  --zoom FACTOR        Zoom factor passed to render-zoom-intro.sh (default: 1.12)
   --direction MODE     "settle" or "in" (default: settle)
   --uninstall          Remove the installed hook and cached intro video
   --dry-run            Show actions without writing files
@@ -65,11 +65,12 @@ fi
 
 if (( UNINSTALL )); then
   if (( DRY_RUN )); then
-    printf '[dry-run] Would remove %s, %s, and %s (if present)\n' "$HOOK_FILE" "$CACHE_VIDEO" "$NATIVE_VIDEO"
+    printf '[dry-run] Would remove %s and %s (if present)\n' "$HOOK_FILE" "$CACHE_VIDEO"
     exit 0
   fi
-  rm -f "$HOOK_FILE" "$CACHE_VIDEO" "$NATIVE_VIDEO"
-  printf 'Removed Oppacrypt zoom-on-load hook and rendered intro videos.\n'
+  # The intro in backgrounds/intros/ ships with the theme, so it stays.
+  rm -f "$HOOK_FILE" "$CACHE_VIDEO"
+  printf 'Removed Oppacrypt zoom-on-load hook and cached video.\n'
   exit 0
 fi
 
