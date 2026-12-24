@@ -11,6 +11,7 @@ A dark teal vault-guard theme for [Omarchy](https://omarchy.org/) 4.6. It is the
 [![Plugin Oppacrypt](https://img.shields.io/badge/Plugin-Oppacrypt-2BC4C6?style=flat-square&labelColor=09181C)](https://github.com/hexawulf/oppacrypt)
 [![Ghostty Theme](https://img.shields.io/badge/Ghostty-Theme-4FC58F?style=flat-square&labelColor=09181C)](#ghostty-theme)
 [![Fastfetch Pixel Art](https://img.shields.io/badge/Fastfetch-Pixel%20Art-F0B35A?style=flat-square&labelColor=09181C)](#fastfetch-theme)
+[![Wallpaper 4K Animated](https://img.shields.io/badge/Wallpaper-4K%20Animated-2FD6DC?style=flat-square&labelColor=09181C)](#animated-wallpaper)
 [![Intro Zoom](https://img.shields.io/badge/Intro-Zoom-5FA8DC?style=flat-square&labelColor=09181C)](#zoom-intro)
 [![License MIT](https://img.shields.io/badge/License-MIT-A796E0?style=flat-square&labelColor=09181C)](LICENSE)
 
@@ -25,6 +26,12 @@ An old spacecraft rests in the fog. Its main hatch is a round vault door, severa
 A robot stands in front of the door. It has a closed padlock on its chest and one line of light for eyes. It carries no weapon. It has not moved for a long time.
 
 One amber lamp burns on the door frame. Everything else is teal. The guard knows what is behind the door, and it will not tell you.
+
+## Animated wallpaper
+
+![The guard folds its arms, stares, and flexes in front of the vault](previews/loop.webp)
+
+The guard cracks its neck, folds its arms, and stares at you. Then it flexes both arms and goes back to its post. The loop is 3840x2160, 16 seconds long, and has no sound. Omarchy plays it after the intro.
 
 ## Gallery
 
@@ -103,7 +110,7 @@ omarchy theme set oppacrypt
 
 You can also open the Omarchy menu, go to **Install > Style > Theme** and paste the repository address.
 
-The Ghostty file below needs this full install from GitHub. An install from the Omarchy Marketplace contains only the core theme files, which include the intro.
+The Ghostty file below needs this full install from GitHub. An install from the Omarchy Marketplace contains only the core theme files, which include the intro and the animated wallpaper.
 
 ### Ghostty theme
 
@@ -157,12 +164,13 @@ To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 - `chromium.theme`: the browser frame color.
 - `backgrounds/01-oppacrypt.jpeg`: the 2720x1530 wallpaper.
 - `backgrounds/intros/01-oppacrypt.mp4`: the 5-second zoom intro (2560x1440, 60 fps).
+- `backgrounds/loops/01-oppacrypt.mp4`: the 16-second animated wallpaper (3840x2160, 24 fps).
 - `extras/ghostty/oppacrypt`: the standalone Ghostty theme.
 - `extras/fastfetch/`: the pixel-art logo and the layout.
 
 ## Credits and license
 
-The robot is the mascot of the [Oppacrypt](https://github.com/hexawulf/oppacrypt) plugin. The wallpaper was generated with Google Gemini (Nano Banana) from that mascot.
+The robot is the mascot of the [Oppacrypt](https://github.com/hexawulf/oppacrypt) plugin. The wallpaper was generated with Google Gemini (Nano Banana) from that mascot. Google Veo 3.1 made the movement of the animated wallpaper, and Real-ESRGAN enlarged it to 4K.
 
 Created by **Erling Wulf Weinreich (0xWulf)**, `dev@0xwulf.dev`.
 Licensed under the [MIT License](LICENSE).
