@@ -31,7 +31,27 @@ One amber lamp burns on the door frame. Everything else is teal. The guard knows
 
 ![The guard folds its arms, stares, and flexes in front of the vault](previews/loop.webp)
 
-The guard cracks its neck, folds its arms, and stares at you. Then it flexes both arms and goes back to its post. The loop is 3840x2160, 16 seconds long, and has no sound. Omarchy plays it after the intro.
+The guard cracks its neck, folds its arms, and stares at you. Then it flexes both arms and goes back to its post. The loop is 3840x2160, 16 seconds long, and has no sound. Omarchy plays it after the intro. You can [turn it off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
+
+## Turn the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Gallery
 
@@ -142,6 +162,18 @@ cd omarchy-theme-extras
 
 Run `./fastfetch-theme.sh uninstall oppacrypt` to remove it. The layout needs a Nerd Font and a terminal with true color. This also works if you installed the theme from the Omarchy Marketplace.
 
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Oppacrypt compact Fastfetch layout](previews/fastfetch-compact.png)
+
+```bash
+./fastfetch-theme.sh install oppacrypt --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
+
 ### Zoom intro
 
 The theme includes the intro video. It starts close to the guard and pulls back to the full vault door in 5 seconds. The last frame matches the wallpaper. Omarchy plays it at login and when you select the theme.
@@ -166,7 +198,7 @@ To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 - `backgrounds/intros/01-oppacrypt.mp4`: the 5-second zoom intro (2560x1440, 60 fps).
 - `backgrounds/loops/01-oppacrypt.mp4`: the 16-second animated wallpaper (3840x2160, 24 fps).
 - `extras/ghostty/oppacrypt`: the standalone Ghostty theme.
-- `extras/fastfetch/`: the pixel-art logo and the layout.
+- `extras/fastfetch/`: the pixel-art logo and the layout, in full and compact size.
 
 ## Credits and license
 
