@@ -147,6 +147,35 @@ Then add this line to `~/.config/ghostty/config`:
 theme = oppacrypt
 ```
 
+### Glass effect for Ghostty
+
+![Ghostty with the curved teal frame in front of the vault door](previews/ghostty-glass.jpg)
+
+`ghostty.frag` puts a curved teal frame around each Ghostty window, like the glass of an old monitor. It also adds faint scan lines and a weak glow. The text stays sharp. The effect does not move, so it needs almost no extra power.
+
+The effect is optional and off by default.
+
+**Turn it on:** add these lines to `~/.config/ghostty/config`.
+
+```ini
+custom-shader = ?~/.local/state/omarchy/current/theme/ghostty.frag
+custom-shader-animation = false
+```
+
+The frame needs some space around the text. If it covers the first letters, also set `window-padding-x = 14` and `window-padding-y = 14`. The Ghostty config of Omarchy already has these values.
+
+**Turn it off:** delete the `custom-shader` line, or put a `#` in front of it.
+
+```ini
+# custom-shader = ?~/.local/state/omarchy/current/theme/ghostty.frag
+```
+
+After each change, run `omarchy theme set oppacrypt` to load the config again. Open windows change too.
+
+The effect belongs to this theme. When you select a theme without a `ghostty.frag`, Ghostty shows plain windows again.
+
+To turn off only one part, set its value at the top of `~/.config/omarchy/themes/oppacrypt/ghostty.frag` to `0.0`. For example, `RIM` is the teal line and `SCAN` is the scan lines. Then select the theme again.
+
 ### Fastfetch theme
 
 ![Fastfetch with the pixel-art vault guard](previews/fastfetch.png)
@@ -197,6 +226,7 @@ To turn all Omarchy intros off, run `omarchy theme bg intro disable`.
 - `backgrounds/01-oppacrypt.jpeg`: the 2720x1530 wallpaper.
 - `backgrounds/intros/01-oppacrypt.mp4`: the 5-second zoom intro (2560x1440, 60 fps).
 - `backgrounds/loops/01-oppacrypt.mp4`: the 16-second animated wallpaper (3840x2160, 24 fps).
+- `ghostty.frag`: the optional glass effect for Ghostty.
 - `extras/ghostty/oppacrypt`: the standalone Ghostty theme.
 - `extras/fastfetch/`: the pixel-art logo and the layout, in full and compact size.
 
