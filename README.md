@@ -17,7 +17,9 @@ A dark teal vault-guard theme for [Omarchy](https://omarchy.org/) 4.6. It is the
 
 </div>
 
-![Oppacrypt desktop with Neovim, btop and Fastfetch beside the vault guard](previews/desktop.jpg)
+![Ghostty with the curved teal frame and Fastfetch beside the vault guard](previews/ghostty-glass.jpg)
+
+The curved frame around the terminal is the optional [glass effect for Ghostty](#glass-effect-for-ghostty). The logo and layout are the optional [Fastfetch theme](#fastfetch-theme).
 
 ## The guard
 
@@ -54,6 +56,8 @@ The switch works for every Omarchy theme with an animated wallpaper. It stays se
 **Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Gallery
+
+![Oppacrypt desktop with Neovim, btop and Fastfetch beside the vault guard](previews/desktop.jpg)
 
 | Neovim, ANSI colors and btop | Omarchy menu and notification |
 |---|---|
@@ -149,7 +153,7 @@ theme = oppacrypt
 
 ### Glass effect for Ghostty
 
-![Ghostty with the curved teal frame in front of the vault door](previews/ghostty-glass.jpg)
+The picture at the top of this page shows the effect.
 
 `ghostty.frag` puts a curved teal frame around each Ghostty window, like the glass of an old monitor. It also adds faint scan lines and a weak glow. The text stays sharp. The effect does not move, so it needs almost no extra power.
 
