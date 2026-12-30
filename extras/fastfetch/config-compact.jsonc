@@ -79,13 +79,13 @@
       "type": "command",
       "text": "up=$(cut -d. -f1 /proc/uptime); d=$((up / 86400)); h=$((up % 86400 / 3600)); m=$((up % 3600 / 60)); if [ \"$d\" -gt 0 ]; then omarchy-i18n agents.durationDaysHours \"$d\" \"$h\"; elif [ \"$h\" -gt 0 ]; then omarchy-i18n battery.durationHoursMinutes \"$h\" \"$m\"; else omarchy-i18n battery.durationMinutes \"$m\"; fi",
       "key": "󱫐",
-      "keyColor": "38;2;167;150;224"
+      "keyColor": "38;2;172;157;251"
     },
     {
       "type": "command",
-      "text": "theme=$(omarchy-theme-current); printf '%s  \\033[38;2;211;232;231m●\\033[38;2;95;168;220m●\\033[38;2;43;196;198m●\\033[38;2;79;197;143m●\\033[38;2;240;179;90m●\\033[38;2;229;114;122m●\\033[38;2;167;150;224m●\\033[38;2;111;240;242m●\\033[38;2;140;198;240m●\\033[0m\\n' \"$theme\"",
+      "text": "theme=$(omarchy-theme-current); printf '%s  \\033[38;2;211;232;231m●\\033[38;2;95;168;220m●\\033[38;2;43;196;198m●\\033[38;2;79;197;143m●\\033[38;2;240;179;90m●\\033[38;2;229;114;122m●\\033[38;2;172;157;251m●\\033[38;2;111;240;242m●\\033[38;2;140;198;240m●\\033[0m\\n' \"$theme\"",
       "key": "󰸌",
-      "keyColor": "38;2;167;150;224"
+      "keyColor": "38;2;172;157;251"
     },
     {
       "type": "custom",

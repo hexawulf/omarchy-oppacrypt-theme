@@ -58,7 +58,7 @@ theme[free_end]="#6ff0f2"
 # Mem/Disk cached meter (Active Teal -> Hull Blue -> Cipher Violet)
 theme[cached_start]="#148f8c"
 theme[cached_mid]="#5fa8dc"
-theme[cached_end]="#a796e0"
+theme[cached_end]="#ac9dfb"
 
 # Mem/Disk available meter (Dark Highlight -> Status Amber -> Heated Copper)
 theme[available_start]="#2fd6dc"
@@ -78,7 +78,7 @@ theme[download_end]="#6ff0f2"
 # Upload graph colors (Active Teal -> Hull Blue -> Cipher Violet)
 theme[upload_start]="#148f8c"
 theme[upload_mid]="#5fa8dc"
-theme[upload_end]="#a796e0"
+theme[upload_end]="#ac9dfb"
 
 # Process box color gradient for threads, mem and cpu usage
 theme[process_start]="#1d6c6e"

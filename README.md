@@ -13,7 +13,7 @@ A dark teal vault-guard theme for [Omarchy](https://omarchy.org/) 4.6. It is the
 [![Fastfetch Pixel Art](https://img.shields.io/badge/Fastfetch-Pixel%20Art-F0B35A?style=flat-square&labelColor=09181C)](#fastfetch-theme)
 [![Wallpaper 4K Animated](https://img.shields.io/badge/Wallpaper-4K%20Animated-2FD6DC?style=flat-square&labelColor=09181C)](#animated-wallpaper)
 [![Intro Zoom](https://img.shields.io/badge/Intro-Zoom-5FA8DC?style=flat-square&labelColor=09181C)](#zoom-intro)
-[![License MIT](https://img.shields.io/badge/License-MIT-A796E0?style=flat-square&labelColor=09181C)](LICENSE)
+[![License MIT](https://img.shields.io/badge/License-MIT-AC9DFB?style=flat-square&labelColor=09181C)](LICENSE)
 
 </div>
 
@@ -114,7 +114,7 @@ The active window border runs from `#4EE6EA` to `#148F8C` at 45 degrees. The ina
 | Bright Yellow (`11`) | Bright status light | `#FFCC80` | `oklch(0.874 0.1102 76.5)` | 12.25:1 |
 | Blue (`4`) | Hull blue | `#5FA8DC` | `oklch(0.705 0.1059 241.4)` | 7.01:1 |
 | Bright Blue (`12`) | Bright hull blue | `#8CC6F0` | `oklch(0.802 0.0846 240.6)` | 9.88:1 |
-| Magenta (`5`) | Cipher violet | `#A796E0` | `oklch(0.716 0.1073 294.1)` | 6.97:1 |
+| Magenta (`5`) | Cipher violet | `#AC9DFB` | `oklch(0.746 0.1338 290.1)` | 7.74:1 |
 | Bright Magenta (`13`) | Bright cipher violet | `#C6B8F2` | `oklch(0.814 0.0819 295.6)` | 9.96:1 |
 | Cyan (`6`) | Vault seam | `#2BC4C6` | `oklch(0.747 0.1194 196.3)` | 8.47:1 |
 | Bright Cyan (`14`) | Bright vault seam | `#6FF0F2` | `oklch(0.884 0.1139 196.7)` | 13.31:1 |
